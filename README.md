@@ -37,7 +37,3 @@ But Atrolita remembers something different.
 She spent countless childhood evenings on her rooftop, away from the chaos, with nothing but the open sky and her cat for company. Those quiet moments seemed ordinary then, yet they became some of the memories she cherished most.
 
 **Rooftop Nostalgia** is a reminder that peace can often be found in life's simplest moments. Take a break, pet a virtual cat, and enjoy the quiet beauty of an ordinary evening.
-
-## License
-
-This project is open source under the MIT License.
