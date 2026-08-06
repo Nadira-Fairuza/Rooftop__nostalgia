@@ -1,0 +1,15 @@
+Button
+Label
+Control
+AudioStreamPlayer2D
+Node2D
+Panel
+VBoxContainer
+CanvasLayer
+CollisionShape2D
+Area2D
+Timer
+AnimatedSprite2D
+Sprite2D
+CharacterBody2D
+Camera2D

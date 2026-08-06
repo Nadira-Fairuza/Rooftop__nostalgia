@@ -1,0 +1,1 @@
+-e ".godot/\n*.translation\nexport_presets.cfg" 
